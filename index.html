@@ -16,10 +16,10 @@ body {
 }
 .container { max-width: 1100px; margin: 0 auto; padding: 2rem 1.5rem; }
 nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 5rem; }
-nav .logo { font-weight: 700; font-size: 1.25rem; color: #2A8FBA; }
+nav .logo { font-weight: 700; font-size: 1.25rem; color: #257ca2; }
 nav ul { list-style: none; display: flex; gap: 2rem; }
 nav a { color: #1a2a3a; text-decoration: none; font-size: 0.95rem; }
-nav a:hover { color: #2A8FBA; }
+nav a:hover { color: #257ca2; }
 
 .hero { text-align: center; padding: 3rem 1rem 5rem; }
 .hero h1 {
@@ -27,7 +27,7 @@ nav a:hover { color: #2A8FBA; }
   font-weight: 800;
   letter-spacing: -0.02em;
   margin-bottom: 1.5rem;
-  background: linear-gradient(135deg, #2A8FBA 0%, #194F7A 100%);
+  background: linear-gradient(135deg, #257ca2 0%, #194F7A 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -39,7 +39,7 @@ nav a:hover { color: #2A8FBA; }
 }
 .cta {
   display: inline-block;
-  background: linear-gradient(135deg, #2A8FBA, #1F6F94);
+  background: linear-gradient(135deg, #257ca2, #1F6F94);
   color: white;
   padding: 1rem 2.5rem;
   border-radius: 999px;
@@ -63,7 +63,7 @@ nav a:hover { color: #2A8FBA; }
   border-radius: 24px;
   box-shadow: 0 4px 24px rgba(0,0,0,0.04);
 }
-.feature h3 { color: #2A8FBA; margin-bottom: 0.5rem; }
+.feature h3 { color: #257ca2; margin-bottom: 0.5rem; }
 .feature .icon { font-size: 2rem; margin-bottom: 1rem; }
 
 .science {
@@ -75,7 +75,7 @@ nav a:hover { color: #2A8FBA; }
 .science h2 { margin-bottom: 1.5rem; }
 .science table { width: 100%; border-collapse: collapse; }
 .science td { padding: 0.75rem 0; border-bottom: 1px solid #eef2f5; }
-.science td:last-child { text-align: right; font-weight: 600; color: #2A8FBA; }
+.science td:last-child { text-align: right; font-weight: 600; color: #257ca2; }
 
 footer {
   text-align: center;
@@ -85,7 +85,7 @@ footer {
   border-top: 1px solid #dde5ec;
   margin-top: 4rem;
 }
-footer a { color: #2A8FBA; margin: 0 0.75rem; text-decoration: none; }
+footer a { color: #257ca2; margin: 0 0.75rem; text-decoration: none; }
 
 /* Large displays: the shell was pinned at 1100px, which on a 2560px monitor
    reads as a narrow column adrift in empty space. Widen the shell AND scale the
@@ -103,8 +103,10 @@ footer a { color: #2A8FBA; margin: 0 0.75rem; text-decoration: none; }
   .hero p.tagline { max-width: 720px; }
 }
 </style>
+<link rel="stylesheet" href="a11y.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
 <div class="container">
   <nav>
     <div class="logo">DeepSip</div>
@@ -113,6 +115,7 @@ footer a { color: #2A8FBA; margin: 0 0.75rem; text-decoration: none; }
       <li><a href="privacy.html">Privacy</a></li>
     </ul>
   </nav>
+<main id="main" tabindex="-1">
 
   <section class="hero">
     <h1>Drink smarter,<br>not just more.</h1>
@@ -172,8 +175,8 @@ footer a { color: #2A8FBA; margin: 0 0.75rem; text-decoration: none; }
       <tr><td>Spirits</td><td>-50%</td></tr>
     </table>
   </div>
-
-  <footer>
+</main>
+<footer>
     <div>
       <a href="support.html">Support</a>·
       <a href="privacy.html">Privacy Policy</a>·
